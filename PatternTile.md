@@ -1,4 +1,5 @@
-PatternTile is the base functions for all ASCII to Layout objects
+PatternTile is the base functions for all ASCII to Layout objects. 
+PatternTile can be found in `cic-core/src/core/patterntile.cpp`
 
 ###Properties
 - yoffset : number [optional] : Vertical grid offset of the origin
@@ -51,4 +52,3 @@ The possible rectangle definitions are
   current grid
 - 'Q' : Add two cuts centered in the center of the current grid
 - 'r' : Add metal resistor
-
