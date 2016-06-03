@@ -43,4 +43,4 @@ The used rule names are listed below
 - XXXenclosure : enclosure of current layer around layer XXX
 - XXXencOpposite :, enclosure of current layer around layer XXX, used when there is more than two cuts on a via
 
-A special rule is the 'ROUTE' layer, which does not correspond to a GDS layer. It's used to set the grid for the PatternTile objects, and only has 'verticalgrid' and 'horizontalgrid'
+A special rule is the 'ROUTE' layer, which does not correspond to a GDS layer. It's used to set the grid for the PatternTile objects, and only has 'verticalgrid' and 'horizontal grid' rule names.
