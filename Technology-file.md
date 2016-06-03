@@ -33,7 +33,7 @@ All rules are defined as a multiplum of the gamma.
 "M2"   : {                      //Layer to apply rules for
     "space" : 1,                // rule name : multiplum of gamma
     "width" : 1 },
-``
+```
 
 The used rule names are listed below
 - space     : distance between two rectangles
