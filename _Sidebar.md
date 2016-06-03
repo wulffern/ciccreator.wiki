@@ -4,7 +4,7 @@ Basics
 - [[Object Definition File]]
 - [[Netlist]]
 
-Object types 
+Cells
 ===============
 - [[Cell]]
 - [[PatternTile]]
