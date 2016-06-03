@@ -35,3 +35,4 @@ Each cell will trigger actions in a specific sequence. The sequence is as follow
 - Run `afterPaint` of the current cell
 - Add the object as a child of Design
 - Add to the static list of cells
+
