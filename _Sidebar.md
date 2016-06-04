@@ -4,10 +4,13 @@ Basics
 - [[Object Definition File]]
 - [[Netlist]]
 
-Key concepts
+Routing
 ===============
 - [[Route]]
-- [[Port searching]]
+- [[Directed Route]]
+- [[Connectivity Route]]
+- [[Route Type]]
+- [[Route Options]]
 
 Cells
 ===============
