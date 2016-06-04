@@ -17,7 +17,7 @@ Starting from the left
 
 ```
 
-[[graphics/Directed_StartLeft_Left(-|--).png]]
+[[graphics/StartLeft_Left.png]]
 
 Starting from the right
 ```json
@@ -29,7 +29,7 @@ Starting from the right
 }
 ```
 
-[[graphics/Directed_StartLeft_Left(-|--).png]]
+[[graphics/StartLeft_Left.png]]
 
 
 #### Right (--|-)
@@ -46,7 +46,7 @@ Starting from the left
 }
 ```
 
-[[graphics/Directed_StartRight_Left(-|--).png]]
+[[graphics/StartRight_Left.png]]
 
 
 ```json
@@ -59,7 +59,7 @@ Starting from the left
 
 ```
 
-[[graphics/Directed_StartRight_Right(-|--).png]]
+[[graphics/StartRight_Right.png]]
 
 #### U left route (|-)
 The U route will go one metal spacing left, up or down, and back
@@ -74,7 +74,7 @@ again.
 }		
 ```
 
-[[graphics/Directed_U_Left(|-).png]]
+[[graphics/U_Left.png]]
 
 
 #### U right route (-|)
@@ -90,7 +90,7 @@ again.
 }
 ```
 
-[[graphics/Directed_U_Right(-|).png]]
+[[graphics/U_Right.png]]
 
 
 #### Vertical route (||)
@@ -106,4 +106,4 @@ draw a straight vertical line up, or down to the stop rectangles.
 }
 ```
 
-[[graphics/Directed_Vertical(||).png]]
+[[graphics/Vertical.png]]
