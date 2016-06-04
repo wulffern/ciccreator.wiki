@@ -6,6 +6,7 @@ and
 https://github.com/wulffern/ciccreator/tree/master/examples/routes.json
 for the example source code used in this wiki.
 
-[[Connectivity Route]]
-[[Directed Route]]
+
+- [[Connectivity Route]]
+- [[Directed Route]]
 
