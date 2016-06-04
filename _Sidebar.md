@@ -4,10 +4,14 @@ Basics
 - [[Object Definition File]]
 - [[Netlist]]
 
-Key concepts
+Routing
 ===============
 - [[Route]]
-- [[Port searching]]
+- [[Connectivity Route]]
+- [[Directed Route]]
+- [[Via]]
+- [[Route Type]]
+- [[Route Options]]
 
 Cells
 ===============
@@ -16,4 +20,3 @@ Cells
 - [[LayoutRotateCell]]
 - [[PatternTile]]
 - [[PatternCapacitor]]
-
