@@ -48,4 +48,4 @@ XB2 A DDD
 ```
 
 Will produce 
-[[graphics//DirectedRoute.png]]
+[[graphics/DirectedRoute.png]]
