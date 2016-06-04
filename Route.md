@@ -12,7 +12,7 @@ XA2 A DDD
 XB1 B DDD  
 XB2 A DDD
 .ends
-``
+```
 
 Without any routes, we'll get
 ```json
