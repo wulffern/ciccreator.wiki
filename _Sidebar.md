@@ -7,8 +7,8 @@ Basics
 Routing
 ===============
 - [[Route]]
-- [[Directed Route]]
 - [[Connectivity Route]]
+- [[Directed Route]]
 - [[Route Type]]
 - [[Route Options]]
 
@@ -19,4 +19,3 @@ Cells
 - [[LayoutRotateCell]]
 - [[PatternTile]]
 - [[PatternCapacitor]]
-
