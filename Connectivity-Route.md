@@ -38,6 +38,6 @@ Or even matching both A and B
 }
 
 ```
-
-
 [[graphics/Connectivity_AB.png]]
+
+Even though we match both nets, the compiler knows it should not try and route A->B. But the Router is very dum, it does not know it's created a short.
