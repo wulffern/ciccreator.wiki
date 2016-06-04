@@ -20,3 +20,27 @@ Without any routes, we'll get
 ```
 
 [[graphics/TEST.png]]
+
+We can add a route by matching for example 'B' with
+```json
+{ "name" : "Connectivity_B_-|--",
+  "inherit": "TEST",
+  "beforeRoute": [
+	{"addConnectivityRoutes" : [["M1","B","-|--"]]}
+  ]
+}
+```
+
+[[graphics/Connectivity_B.png]]
+
+Or even matching both A and B
+```json
+{ "name" : "Connectivity_A|B_-",
+  "inherit": "TEST",
+  "beforeRoute": [
+	  {"addConnectivityRoutes" : [["M1","A|B","-"]]}
+  ]
+}
+
+```
+
