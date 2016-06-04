@@ -5,6 +5,15 @@ via up to the routing layer specified.
 #### Automatic via
 Routes will find the necessary transisitons for routes.
 
+```
+.subckt TESTVIA S D B
+XA1 S D B DDMVIA
+XA2 S D B DDMVIA
+XB1 S D B DDMVIA
+XB2 S D B DDMVIA
+.ends
+```
+
 ```json
 { "name" : "TESTVIA",
   "class" : "cIcCore::LayoutCell",
