@@ -29,7 +29,7 @@ Starting from the right
 }
 ```
 
-[[graphics/StartLeft_Left.png]]
+[[graphics/StartLeft_Right.png]]
 
 
 #### Right (--|-)
