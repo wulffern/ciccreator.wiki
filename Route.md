@@ -17,5 +17,6 @@ XB2 A DDD
 Without any routes, we'll get
 ```json
 { "name" : "TEST", "class" : "cIcCore::LayoutCell"}
-``
+```
 
+[[graphics/TEST.png]]
