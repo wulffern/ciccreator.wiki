@@ -24,7 +24,7 @@ Starting from the right
 { "name" : "Directed_StartLeft_Right(--|-)",
   "inherit": "TEST",
   "beforeRoute": [
-    {"addDirectedRoutes" : [["M1","S","XA1:S--|-XB2:S"]]}
+    {"addDirectedRoutes" : [["M1","S","XB2:S-|--XA1:S"]]}
   ]
 }
 ```
