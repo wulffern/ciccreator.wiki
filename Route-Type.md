@@ -20,23 +20,7 @@ Starting from the left
 [[graphics/StartLeft_Left.png]]
 
 Starting from the right
-```json
-{ "name" : "Directed_StartLeft_Right(--|-)",
-  "inherit": "TEST",
-  "beforeRoute": [
-    {"addDirectedRoutes" : [["M1","S","XB2:S-|--XA1:S"]]}
-  ]
-}
-```
 
-[[graphics/StartLeft_Right.png]]
-
-
-#### Right (--|-)
-The 'Right' route will go one metal spacing to the right, then up, and
-or down, and finish the route. 
-
-Starting from the left
 ```json
 { "name" : "Directed_StartRight_Left(-|--)",
   "inherit": "TEST",
@@ -47,6 +31,25 @@ Starting from the left
 ```
 
 [[graphics/StartRight_Left.png]]
+
+
+
+
+#### Right (--|-)
+The 'Right' route will go one metal spacing to the right, then up, and
+or down, and finish the route. 
+
+Starting from the left
+```json
+{ "name" : "Directed_StartLeft_Right(--|-)",
+  "inherit": "TEST",
+  "beforeRoute": [
+    {"addDirectedRoutes" : [["M1","S","XB1:S--|-XB2:S"]]}
+  ]
+}
+```
+
+[[graphics/StartLeft_Right.png]]
 
 
 ```json
