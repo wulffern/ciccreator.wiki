@@ -1,6 +1,7 @@
 The technology file is divided into sections the following files: layers, technology, rules
 
 ##layers
+
 All GDSII layers used must be described here. Some common layers are OD, PO, M1, M2, etc. But you can define your own layers, for example
 ```
 "PO"  : { "number" : 7,         //GDS layer number
@@ -14,6 +15,7 @@ All GDSII layers used must be described here. Some common layers are OD, PO, M1,
 ```
 
 ##technology
+
 The 'devices' keyword defines the known devices
 ```
   "pch_lvt_io" : {                   //name used internally in the compiler
@@ -28,6 +30,7 @@ The 'gamma' keyword can be used to specify the scaling used for the rules. The d
 ```
 
 ##rules
+
 All rules are defined as a multiplum of the gamma. 
 ```
 "M2"   : {                      //Layer to apply rules for
