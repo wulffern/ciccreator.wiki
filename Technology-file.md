@@ -1,6 +1,6 @@
 The technology file is divided into sections the following files: layers, technology, rules
 
-##layers
+## layers
 
 All GDSII layers used must be described here. Some common layers are OD, PO, M1, M2, etc. But you can define your own layers, for example
 ```
@@ -14,7 +14,7 @@ All GDSII layers used must be described here. Some common layers are OD, PO, M1,
         }
 ```
 
-##technology
+## technology
 
 The 'devices' keyword defines the known devices
 ```
@@ -29,7 +29,7 @@ The 'gamma' keyword can be used to specify the scaling used for the rules. The d
 "gamma" : 500
 ```
 
-##rules
+## rules
 
 All rules are defined as a multiplum of the gamma. 
 ```
