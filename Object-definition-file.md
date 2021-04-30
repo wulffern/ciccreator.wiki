@@ -2,9 +2,9 @@ The object definition file contains the almost everything except for the placeme
 
 The two main objects are `header`and `cells`. 
 
-##Header
+## Header
 In `header`you can write whatever you want, everything is ignored by the compiler as long as it follows JSON syntax.
 
-##Cells
+## Cells
 `cells` is an array of all the cells in the design. The order of the cells are important, since a cell can't be referenced until it's been created. 
 
