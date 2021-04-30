@@ -24,14 +24,14 @@ for example
 ```json
 [
 	[ "M1",
-    "--xxxQxxxxx---",
+        "--xxxQxxxxx---",
 	"----------x---",
-    "--xxxxxkx-x---",
+        "--xxxxxkx-x---",
 	"--------x-D---",
 	"--xxxxxxx-x---",
-    "--------x-x---",
+        "--------x-x---",
 	"--xxxxxkx-x---",
-    "----------x---",
+        "----------x---",
 	"--xxxQxxxxx---"
 	]
 ]
