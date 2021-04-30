@@ -1,7 +1,7 @@
 
 Cell is the fundamental object of all objects in the layout (Ok, some object, like Port, inherit only Rect, but most inherit Cell). Cell can be found in `cic-core/src/core/cell.cpp`
 
-#Properties
+# Properties
 In the object definition file the Cell can contain certain properties
 - name [mandatory] : Name of the cell, must be uniq
 - class [optional] : will use `LayoutCell` if it's not specified. In `cic-core/src/core/design.cpp`constructor there is a list of allowed cells
@@ -10,7 +10,7 @@ In the object definition file the Cell can contain certain properties
 - comment [optional] : can occur anywhere, and is ignored by the compiler
 - new [optional] : Arguments to use for the constructor (NOT IMPLEMENTED AS OF 2016-06-03)
 
-#Action
+# Action
 Each cell will trigger actions in a specific sequence. The sequence is as follows:
 - Create object if the class exists
 - Set name
