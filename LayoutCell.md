@@ -2,10 +2,10 @@ LayoutCell extends Cell, it's the most basic cell. It's the default
 class unless `class` parameter is defined. LayoutCell can be found in
 `cici-core/src/core/layoutcell.cpp`
 
-#Properties
+# Properties
 
 
-#Functions
+# Functions
 
 #### setYoffsetHalf 
 If called it will calculate the height of the cell, and adjust the
