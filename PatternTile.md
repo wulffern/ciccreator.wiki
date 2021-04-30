@@ -1,13 +1,13 @@
 PatternTile is the base functions for all ASCII to Layout objects. 
 PatternTile can be found in `cic-core/src/core/patterntile.cpp`
 
-###Properties
+### Properties
 - yoffset : number [optional] : Vertical grid offset of the origin
 - xoffset : number [optional] : Horizontal grid offset of the origin
 - widthoffset : number [optional] : Reduce the width by X grid
 
 
-###Functions
+### Functions
 
 #### fillCoordinatesFromString
 The argument is an array of arrays that contain the ASCII
